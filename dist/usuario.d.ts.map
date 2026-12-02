@@ -1,0 +1,1 @@
+{"version":3,"file":"usuario.d.ts","sourceRoot":"","sources":["../src/usuario.ts"],"names":[],"mappings":"AAAA,qBAAa,OAAO;IAEL,SAAS,EAAE,MAAM;IACjB,IAAI,EAAE,MAAM;IACZ,SAAS,EAAE,OAAO;IAH7B,YACW,SAAS,EAAE,MAAM,EACjB,IAAI,EAAE,MAAM,EACZ,SAAS,GAAE,OAAe,EACjC;CACP"}
